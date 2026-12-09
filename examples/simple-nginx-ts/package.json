@@ -4,8 +4,8 @@
         "@types/node": "22.13.1"
     },
     "dependencies": {
-        "@pulumi/pulumi": "3.279.0",
-        "@pulumi/kubernetes": "4.35.1",
+        "@pulumi/pulumi": "3.280.0",
+        "@pulumi/kubernetes": "4.35.2",
         "@pulumi/kubernetes-ingress-nginx": "latest"
     }
 }
